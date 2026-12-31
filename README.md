@@ -2,11 +2,11 @@
 
 
 <p float="center">
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITD.png"  width="100"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITD.png"  width="90"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="100"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="90"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/TechM.webp"  width="110"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/TechM.webp"  width="100"/>
   &emsp;
   <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/UC.png"  height="95"/>
   &emsp;
