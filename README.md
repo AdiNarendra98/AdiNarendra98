@@ -2,21 +2,21 @@
 
 
 <p float="center">
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITD.png"  width="90"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITD.png"  width="88"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="90"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="88"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/TechM.webp"  width="90"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/TechM.webp"  width="88"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/UC.png"  height="90"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/UC.png"  height="88"/>
   &emsp;
   <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/eth1.png"  width="100" height="95"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/cmu%20logo.jpg"  width="85"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/cmu%20logo.jpg"  width="82"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/ets.png"  width="85"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/ets.png"  width="82"/>
   &emsp;
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/iiithyd.png"  width="85"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/iiithyd.png"  width="82"/>
   &emsp;
 </p>
 
