@@ -2,7 +2,7 @@
 
 
 <p float="center">
-  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="100"/>
+  <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITD.png"  width="100"/>
   &emsp;
   <img src="https://github.com/AdiNarendra98/AdiNarendra98/blob/main/ss/IITI.png"  width="100"/>
   &emsp;
